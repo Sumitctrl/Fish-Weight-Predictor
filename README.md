@@ -1,0 +1,1 @@
+Fish weight prediction uses machine learning to estimate a fish's weight from its physical measurements like length, height, and width, along with its species.
